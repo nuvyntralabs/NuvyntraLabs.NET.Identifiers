@@ -2,7 +2,7 @@
 
 Validate a PAN, a GSTIN checksum, an Aadhaar Verhoeff checksum, or an IBAN.
 
-**Version:** 0.1.1. Not published to nuget.org yet. Do not `dotnet nuget push` from a local clone.
+**Version:** 0.1.2. Not published to nuget.org yet. Do not `dotnet nuget push` from a local clone.
 
 Docs: https://nuvyntralabs.github.io/packages/nuvyntralabs-net-identifiers/
 
@@ -35,6 +35,6 @@ dotnet test NuvyntraLabs.NET.Identifiers.sln
 
 Prefer first: `Plugin.Maui.FormValidation` for email, phone, and required fields.
 
-Target frameworks: `net8.0`, `net9.0`, and `net10.0`. No package dependencies. Nullable, trim, and Native AOT compatible.
+Target frameworks: `net8.0`, `net9.0`, `net10.0`, and `net11.0`. No package dependencies. Nullable, trim, and Native AOT compatible.
 
 Author: Niladri Prasad Padhy. License: MIT.
